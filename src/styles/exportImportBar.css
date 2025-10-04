@@ -1,0 +1,42 @@
+.export-import-bar {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.btn-export, .btn-import {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-export:hover {
+  border-color: var(--green);
+  color: var(--green);
+}
+
+.btn-import:hover {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+
+@media (max-width: 768px) {
+  .export-import-bar {
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  .btn-export, .btn-import {
+    width: 100%;
+    justify-content: center;
+  }
+}

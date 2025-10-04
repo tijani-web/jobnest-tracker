@@ -1,0 +1,62 @@
+[
+  {
+    "id": "mock-1",
+    "company": "Google",
+    "title": "Frontend Developer",
+    "status": "interviewing",
+    "applicationDate": "2024-01-15",
+    "notes": "Technical interview scheduled for next week. Focus on React and system design questions.",
+    "createdAt": "2024-01-10T10:00:00Z",
+    "isMock": true
+  },
+  {
+    "id": "mock-2",
+    "company": "Amazon", 
+    "title": "Full Stack Engineer",
+    "status": "applied",
+    "applicationDate": "2024-01-12",
+    "notes": "Waiting for response. Great benefits package and remote work options.",
+    "createdAt": "2024-01-08T14:30:00Z",
+    "isMock": true
+  },
+  {
+    "id": "mock-3",
+    "company": "Microsoft",
+    "title": "Software Engineer",
+    "status": "offer",
+    "applicationDate": "2024-01-08",
+    "notes": "Received offer! $150k base salary + stock options. Decision needed by Friday.",
+    "createdAt": "2024-01-05T09:15:00Z",
+    "isMock": true
+  },
+  {
+    "id": "mock-4",
+    "company": "Netflix",
+    "title": "UI Developer",
+    "status": "rejected",
+    "applicationDate": "2024-01-05",
+    "notes": "Went through 4 rounds but culture fit wasn't right. Good learning experience.",
+    "createdAt": "2024-01-02T16:45:00Z",
+    "isMock": true
+  },
+  {
+    "id": "mock-5",
+    "company": "Meta",
+    "title": "React Developer",
+    "status": "interviewing",
+    "applicationDate": "2024-01-18",
+    "notes": "System design interview coming up. Working on scalability concepts.",
+    "createdAt": "2024-01-16T11:20:00Z",
+    "isMock": true
+  },
+  {
+    "id": "mock-6",
+    "company": "Apple",
+    "title": "iOS Developer",
+    "status": "applied",
+    "applicationDate": "2024-01-16",
+    "notes": "Swift and UIKit experience required. Hiring process takes 3-4 weeks.",
+    "createdAt": "2024-01-14T13:10:00Z",
+    "isMock": true
+  }
+]
