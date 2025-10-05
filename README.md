@@ -1,16 +1,110 @@
-# React + Vite
+JobNest – React Job Application Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+JobNest is a modern, responsive web app built with React and CSS, as part of my Front-End Web Development Internship at Elevvo Pathways.
 
-Currently, two official plugins are available:
+It allows users to easily add, edit, delete, and track job applications — all saved in localStorage for persistence. The app also supports JSON import/export, ensuring users never lose their job tracking data.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🚀 Features
 
-## React Compiler
+📋 Dashboard Overview – Displays all job applications at a glance
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+➕ Add Job Page – Add a new application with full details
 
-## Expanding the ESLint configuration
+📝 Edit Job – Update job details or status easily
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🗂️ Job Details Page – View and manage detailed job info
+
+💾 LocalStorage Persistence – Keeps your data safe even after refresh
+
+🔄 Import/Export JSON – Backup or restore your job list
+
+🌓 Dark/Light Mode – Theme toggle in Settings
+
+⚡ Responsive Design – Seamless on both desktop and mobile
+
+🧭 React Router Navigation – Smooth, multi-page transitions
+
+🛠️ Tech Stack
+
+React – Component-based UI
+
+CSS – Custom modular styles
+
+React Router – Page navigation
+
+Context API – Global job state management
+
+Lucide React – Modern, clean icons
+
+LocalStorage – Persistent data
+
+📂 Project Structure
+```
+src/
+  assets/
+  components/
+    AddJob.jsx
+    Dashboard.jsx
+    EditJob.jsx
+    EmptyState.jsx
+    ExportImportBar.jsx
+    JobCard.jsx
+    JobDetails.jsx
+    JobForm.jsx
+    Modal.jsx
+    Navbar.jsx
+    Settings.jsx
+    StatusBadge.jsx
+    SummaryCards.jsx
+  context/
+    JobContext.jsx
+  data/
+    mockjobs.json
+  styles/
+    addJob.css
+    dashboard.css
+    editJob.css
+    jobCard.css
+    jobDetails.css
+    modal.css
+    navbar.css
+    settings.css
+    summaryCards.css
+  App.jsx
+  main.jsx
+```
+⚙️ Getting Started
+Prerequisites
+
+Node.js (≥ 18.x recommended)
+
+npm or yarn
+
+Installation
+```
+git clone https://github.com/tijani-web/jobnest-tracker.git
+cd clientsphere-dashboard
+npm install
+
+```
+Run Development Server
+```
+npm run dev
+
+```
+
+
+🙌 Acknowledgements
+
+This project was completed as part of the Elevvo Pathways Front-End Web Development Internship.
+
+Special thanks to:
+
+Elevvo Pathways ([https://www.linkedin.com/company/elevvopaths/
+]) – for the learning opportunity
+
+Lucide React ([https://lucide.dev/
+]) – for icons
+
+Vite ([https://vitejs.dev/
+]) – for fast build and dev environment
