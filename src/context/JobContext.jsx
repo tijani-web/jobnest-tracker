@@ -1,6 +1,6 @@
 import React, { createContext, useContext, useReducer, useEffect } from 'react';
 import { format } from 'date-fns';
-import mockJobs from '../data/mockJobs.json';
+import mockjobs from '../data/mockjobs.json'
 
 // Create the context
 export const JobContext = createContext();
@@ -25,7 +25,6 @@ const jobReducer = (state, action) => {
       return { ...state, jobs: filteredJobs };
     case 'SET_THEME':
       localStorage.setItem('jobnest_theme', action.payload);
-      // ADD THIS LINE - This applies the theme to the body
       document.body.setAttribute('data-theme', action.payload);
       return { ...state, theme: action.payload };
     default:
@@ -46,7 +45,6 @@ export const JobProvider = ({ children }) => {
   const savedJobs = localStorage.getItem('jobnest_jobs');
   const savedTheme = localStorage.getItem('jobnest_theme') || 'light';
   
-  // ADD THIS LINE - Apply theme to body on app start
   document.body.setAttribute('data-theme', savedTheme);
   
   if (savedJobs) {
@@ -54,8 +52,8 @@ export const JobProvider = ({ children }) => {
     dispatch({ type: 'SET_JOBS', payload: JSON.parse(savedJobs) });
   } else {
     // If first time user, show mock data
-    dispatch({ type: 'SET_JOBS', payload: mockJobs });
-    localStorage.setItem('jobnest_jobs', JSON.stringify(mockJobs));
+    dispatch({ type: 'SET_JOBS', payload: mockjobs });
+    localStorage.setItem('jobnest_jobs', JSON.stringify(mockjobs));
   }
   
   dispatch({ type: 'SET_THEME', payload: savedTheme });
@@ -66,7 +64,7 @@ export const JobProvider = ({ children }) => {
       id: crypto.randomUUID(),
       ...jobData,
       createdAt: new Date().toISOString(),
-      isMock: false // User-added jobs are not mock data
+      isMock: false // 
     };
     dispatch({ type: 'ADD_JOB', payload: newJob });
   };
@@ -122,8 +120,8 @@ export const JobProvider = ({ children }) => {
 
   const clearAllJobs = () => {
     // When clearing all, reset to mock data
-    dispatch({ type: 'SET_JOBS', payload: mockJobs });
-    localStorage.setItem('jobnest_jobs', JSON.stringify(mockJobs));
+    dispatch({ type: 'SET_JOBS', payload: mockjobs });
+    localStorage.setItem('jobnest_jobs', JSON.stringify(mockjobs));
   };
 
   const value = {
